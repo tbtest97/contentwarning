@@ -1,2 +1,2 @@
 # contentwarning
-Test Repo for Content Warning
+Test Repo for Content Warnings
